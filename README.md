@@ -9,7 +9,6 @@
 - Python
 - Godot
 - C#
-- FastAPI, Uvicorn, YAML
 
 # Projects I've contributed to
 - [Immobiliare](https://github.com/orgs/immobiliareai/repositories?q=immobiliare) : most of my work was SQL database management and optimization, though I did contribute to the front-end as well. After graduating, I also helped onboard students that are currently contributing to the project.
